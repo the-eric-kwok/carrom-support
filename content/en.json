@@ -1,0 +1,95 @@
+{
+  "brand": "Carrom &amp; Gyiren",
+  "support": "Game support",
+  "privacy": "Privacy policy",
+  "contact": "Email the developer",
+  "description": "<p>For help or feedback, include your device model, OS and app versions, game mode and the steps that led to the issue. Hide personal details in screenshots.</p>",
+  "faq": [
+    [
+      "How do we share one screen?",
+      "<p>Choose Two players, then Pass and play. Put the phone between you. The controls turn toward the next player. On a Mac, the board turns instead and the controls stay upright.</p>"
+    ],
+    [
+      "How do we play on two devices?",
+      "<p>Turn on Bluetooth and connect both devices to the same Wi-Fi. Allow Bluetooth and local network access. Choose Two players, then Nearby play. One player selects Create room. The other selects Join room and checks the room number before joining.</p>"
+    ],
+    [
+      "Can a friend scan a room code?",
+      "<p>If the host’s iPhone or Mac shows a room code, scan it with the iPhone camera. Allow Bluetooth on both devices. Scanning works without a shared Wi-Fi network. The first App Clip download needs internet access. Keep the code between players.</p>"
+    ],
+    [
+      "Can’t find or join a room?",
+      "<p>Keep the game open on both screens. Check Bluetooth and local network permissions in system settings. Guest Wi-Fi may block connections between devices, so try a home network. Empty rooms close after five minutes. Create a new room if needed.</p>"
+    ],
+    [
+      "How do I fine-tune a shot?",
+      "<p>Hold the wheel and drag slowly. Follow the dotted line to the first point of contact, adjust the power and tap Shoot.</p>"
+    ]
+  ],
+  "effective": "Effective",
+  "paid": [
+    [
+      "Gameplay and device data",
+      "<p>No account is required. The game has no third-party advertising, analytics or crash reporting tools. The developer does not receive match histories, sell personal information or track you across apps.</p><p>Your device stores the game variant, language, power limits for each variant, sound and vibration preferences until you change them or delete the app and its data.</p>"
+    ],
+    [
+      "Nearby play",
+      "<p>Only Nearby play uses Bluetooth to discover rooms. Nearby devices can read the room number, local network address, port and temporary connection key. Both devices exchange aim, shots and board state directly over the local network without a developer server. A room number is not a password. Play on networks you trust.</p><p>Return to the lobby to disconnect. You can revoke Bluetooth and local network permissions in system settings and still play offline against the computer or share a screen.</p>"
+    ],
+    [
+      "Email and deletion requests",
+      "<p>If you email us, mail providers process your message. The developer uses your email address, message and attachments only to handle your request and keeps them while resolving it and following up as needed. Email us with privacy questions or to request deletion of this correspondence.</p><a class=\"mail\" dir=\"ltr\" href=\"mailto:eric_kwoc@icloud.com\">eric_kwoc@icloud.com</a>"
+    ],
+    [
+      "Visiting this site",
+      "<p>GitHub Pages hosts this site. GitHub logs visitor IP addresses for security. We add no analytics or advertising scripts.</p><a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub Privacy Statement</a>"
+    ]
+  ],
+  "scope": "This policy covers the free app, including after a lifetime unlock. It does not cover the separate paid edition. No game account is required.",
+  "free": [
+    [
+      "Playing and joining games",
+      "<p>Your device keeps settings, game progress, daily play counts, coins, reward claims, ad timing and purchase status. Nearby play exchanges room, connection and game information with participating devices over local connections. Camera access is used to scan room codes. The game does not send camera images to our servers. The iOS App Clip is for joining games and does not include our ad or analytics SDKs.</p>"
+    ],
+    [
+      "Ads and privacy choices",
+      "<p>The free app uses Google AdMob for app-open and between-game ads. We request non-personalized ads. Google’s User Messaging Platform checks which privacy choices apply and stores consent preferences. Where available, reopen ad privacy options in the app’s privacy settings to change your choices.</p>\n<p>Google and its ad partners may process IP addresses and approximate location, device or app identifiers, ad views, clicks, app interactions, crash reports and performance data to deliver and measure ads, limit repetition, diagnose problems and prevent fraud. Non-personalized ads can still use device storage and identifiers. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses partner data</a>.</p>"
+    ],
+    [
+      "Usage analytics",
+      "<p>You can turn usage analytics off in Settings. When enabled and available, Google Analytics for Firebase may receive app-instance and device information, approximate location, session and usage events, game starts and completions, reward and limit events, ad activity, purchase prompts and purchase outcomes. We use these to understand gameplay and improve the free edition. This setting is separate from ad consent and store processing.</p>"
+    ],
+    [
+      "Purchases and restoration",
+      "<p>Apple or Google processes payments under its own terms. The app checks store transaction details and purchase status to unlock or restore features. We do not receive your full payment card details. When analytics is enabled, a random request identifier may link a purchase to a prompt and a verified purchase event may be sent once. Lifetime unlock removes ads and play limits and stops routine usage analytics.</p>"
+    ],
+    [
+      "Keeping and deleting data",
+      "<p>Local data remains until replaced, cleared or removed with the app. Removing the app does not delete store records or data already sent to providers. Provider retention and processing, including processing in other countries, are described in the <a href=\"https://policies.google.com/privacy\">Google privacy policy</a>, <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy information</a> and <a href=\"https://www.apple.com/legal/privacy/\">Apple privacy policy</a>.</p>"
+    ],
+    [
+      "Contact",
+      "<p>For questions or requests to access, correct or delete data, contact the developer, Yaoming Guo, at <a href=\"mailto:eric_kwoc@icloud.com\">eric_kwoc@icloud.com</a>. Please include your platform and app version. Do not send passwords or payment details.</p>"
+    ]
+  ],
+  "name": "English",
+  "paidLabel": "Paid edition",
+  "freeLabel": "Free edition",
+  "questions": "Frequently asked questions",
+  "sitemap": "Sitemap",
+  "contents": "Contents",
+  "extra": [
+    [
+      "Can I play after reaching the daily limit?",
+      "<p>You get five games on each of your first seven play days, then three per day. Finish a game you start to claim 10 coins once a day. Exchange 30 coins for one extra game per day. Joining a friend’s room is unlimited.</p>"
+    ],
+    [
+      "How do I restore lifetime access?",
+      "<p>Use the original store account and choose Restore purchases in the free app’s settings. Lifetime unlock removes ads and game limits. The separate paid app is a different purchase.</p>"
+    ],
+    [
+      "How do I change privacy choices?",
+      "<p>Open Usage analytics and Privacy policy in Settings to turn analytics off. Ad privacy options appear separately when available.</p>"
+    ]
+  ]
+}
